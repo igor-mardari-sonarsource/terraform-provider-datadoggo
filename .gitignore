@@ -1,0 +1,4 @@
+dist/
+*.tfstate
+*.tfstate.backup
+.terraform/
